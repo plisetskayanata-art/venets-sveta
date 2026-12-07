@@ -5,7 +5,7 @@
 ## Как добавить на GitHub Pages
 1. Создай аккаунт на https://github.com/ (если его ещё нет).
 2. Создай новый репозиторий, например `venets-sveta`.
-3. Загрузи в корень репозитория файлы `index.html`, `style.css`, `script.js`.
+3. Загрузи в корень репозитория файлы `index.html`, `style.css`, `script.js` и папку `assets` целиком (в ней лежит `cover.webp`).
 4. Открой Settings → Pages.
 5. В разделе Build and deployment выбери Deploy from a branch, ветку `main`, папку `/ (root)`, нажми Save.
 6. Подожди публикации — GitHub покажет адрес сайта.
