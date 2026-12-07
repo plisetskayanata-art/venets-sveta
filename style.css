@@ -36,3 +36,40 @@ body{background:#0b0809}.site-header{background:#0b0809ed;border-bottom-color:#9
 /* В главном блоке героев остаются только Кора и Морок */
 .protagonists-grid{grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;gap:28px}
 @media(max-width:680px){.protagonists-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+
+/* Первый экран: обложка книги — главный визуальный акцент */
+.hero-cover-first{
+  min-height:calc(100vh - 82px);
+  grid-template-columns:minmax(300px,.85fr) minmax(320px,1fr);
+  gap:clamp(35px,7vw,110px);
+  align-items:center;
+  padding-top:65px;padding-bottom:90px;
+  background:radial-gradient(ellipse at 30% 48%,#4a252b55,transparent 46%),linear-gradient(115deg,#100b0d,#171014 58%,#0b0809);
+}
+.hero-cover-stage{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero-cover-stage .eyebrow{justify-content:center;white-space:nowrap}
+.hero-cover-stage .book-cover.real-cover{
+  width:min(390px,100%);
+  max-height:calc(100vh - 245px);
+  aspect-ratio:1024/1536;
+  object-fit:contain;
+  box-shadow:0 28px 75px #000c,0 0 0 1px #c79a6c88,0 0 65px #8b354022;
+}
+.hero-cover-stage .cover-caption{margin-top:17px}
+.hero-cover-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.hero-cover-side{position:relative;z-index:2;max-width:620px}
+.hero-cover-side .hero-side-kicker{font-size:10px;letter-spacing:.28em;color:#c6a078}
+.hero-cover-side h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:.96;font-size:clamp(54px,6.4vw,92px);letter-spacing:-.035em;margin:20px 0}
+.hero-cover-side h1 em{color:#c59a69}
+.hero-cover-side .hero-lead{font-size:clamp(21px,2.1vw,29px)}
+@media(max-width:760px){
+ .hero-cover-first{grid-template-columns:1fr;gap:36px;padding:48px 7vw 95px;text-align:center}
+ .hero-cover-stage{order:0}
+ .hero-cover-stage .book-cover.real-cover{width:min(300px,72vw);max-height:none}
+ .hero-cover-side{order:1;margin:auto}
+ .hero-cover-side .hero-side-kicker{font-size:9px}
+ .hero-cover-side h1{font-size:clamp(46px,12vw,68px);margin:14px 0}
+ .hero-cover-side .hero-lead{font-size:21px}
+ .hero-cover-stage .eyebrow{font-size:8px}
+}
